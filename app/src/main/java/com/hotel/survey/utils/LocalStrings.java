@@ -22,7 +22,7 @@ public final class LocalStrings {
     public static String enquete(String lang) {
         switch (norm(lang)) {
             case "EN":  return "Satisfaction survey";
-            case "AR":  return "استبيان رضا";
+            case "AR":  return "تقييم الخدمات";
             case "ALL": return "Zufriedenheitsumfrage";
             default:    return "Enquête de satisfaction";
         }
@@ -31,7 +31,7 @@ public final class LocalStrings {
     public static String slogan(String lang) {
         switch (norm(lang)) {
             case "EN":  return "Your satisfaction is our priority.";
-            case "AR":  return "رضاكم أولويتنا.";
+            case "AR":  return "رأيك يهمنا.";
             case "ALL": return "Ihre Zufriedenheit ist unsere Priorität.";
             default:    return "Votre satisfaction est notre priorité.";
         }
@@ -67,7 +67,7 @@ public final class LocalStrings {
     public static String navHint(String lang) {
         switch (norm(lang)) {
             case "EN":  return "◄ ► Navigate  |  OK to Confirm";
-            case "AR":  return "◄ ► التنقل  |  موافق للتأكيد";
+            case "AR":  return "◄ ► التنقل  |  OK للتأكيد";
             case "ALL": return "◄ ► Navigieren  |  OK zum Bestätigen";
             default:    return "◄ ► Naviguer  |  OK pour Confirmer";
         }
@@ -152,7 +152,7 @@ public final class LocalStrings {
     public static String thankYouSlogan(String lang) {
         switch (norm(lang)) {
             case "EN":  return "Your satisfaction is our priority.";
-            case "AR":  return "رضاكم أولويتنا.";
+            case "AR":  return "سعادتكم هي هدفنا.";
             case "ALL": return "Ihre Zufriedenheit ist unsere Priorität.";
             default:    return "Votre satisfaction est notre priorité.";
         }
