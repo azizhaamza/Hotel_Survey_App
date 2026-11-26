@@ -24,8 +24,8 @@
             <ImageView
                 android:layout_width="170dp"
                 android:layout_height="150dp"
-                android:src="@drawable/logo_hasdrubal_w"
-                android:contentDescription="hasdrubal logo" />
+                android:src="@drawable/logo_palace_royal"
+                android:contentDescription="palce royal Logo"/>
 
             <TextView
                 android:layout_width="wrap_content"

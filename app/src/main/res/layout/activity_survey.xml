@@ -62,10 +62,10 @@
             android:paddingEnd="20dp">
 
             <ImageView
-                android:layout_width="75dp"
-                android:layout_height="75dp"
-                android:src="@drawable/logo_hasdrubal_w"
-                android:contentDescription="hasdrubal Logo" />
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                android:src="@drawable/logo_palace_royal"
+                android:contentDescription="palace royal Logo" />
 
             <LinearLayout
                 android:layout_width="0dp"
